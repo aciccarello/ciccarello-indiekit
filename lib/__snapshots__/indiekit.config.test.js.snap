@@ -38,6 +38,14 @@ exports[`should be able to import the config without failing 1`] = `
   ],
   "publication": {
     "categories": "http://localhost:8080/posts/tags/index.json",
+    "channels": {
+      "excluded": {
+        "name": "Excluded Channel",
+      },
+      "main": {
+        "name": "Main Channel",
+      },
+    },
     "enrichPostData": true,
     "me": "http://localhost:8080",
     "postTemplate": [Function],

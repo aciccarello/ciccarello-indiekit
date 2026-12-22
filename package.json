@@ -32,7 +32,7 @@
     "@indiekit/post-type-jam": "^1.0.0-beta.29",
     "@indiekit/store-file-system": "^1.0.0-beta.28",
     "@indiekit/store-github": "^1.0.0-beta.29",
-    "dotenv": "^17.4.2",
+    "dotenv": "^18.0.10",
     "html-metadata": "^3.0.1",
     "jest": "^30.4.2",
     "yaml": "^2.9.0"
@@ -43,7 +43,7 @@
     "sharp@0.34.5": true,
     "fsevents@2.3.3": true,
     "bcrypt@6.0.0": true,
-    "@parcel/watcher@2.5.6": true,
-    "unrs-resolver@1.12.2": true
+    "unrs-resolver@1.12.2": true,
+    "@parcel/watcher@2.6.0": true
   }
 }

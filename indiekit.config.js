@@ -64,6 +64,14 @@ store.name,
     me: baseUrl,
     categories: baseUrl + "/posts/tags/index.json",
     enrichPostData: true,
+    channels: {
+      main: {
+        name: "Main Channel",
+      },
+      excluded: {
+        name: "Excluded Channel",
+      },
+    },
     postTypes: [
       {
         type: "article",
