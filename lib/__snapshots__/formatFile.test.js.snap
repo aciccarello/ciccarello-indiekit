@@ -134,6 +134,27 @@ This is your reminder that having a personal website entitles you to blog howeve
 "
 `;
 
+exports[`should handle empty content gracefully 1`] = `
+"---
+date: 2026-07-26T02:19:14.158Z
+slug: you-dont-have-to-blog-like-me
+in-reply-to: https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/
+tags:
+  - IndieWeb
+references:
+  - referenceIdUrl: https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/
+    url: https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/
+    name: What are your Christmas traditions?
+    type: entry
+syndication:
+  - https://news.indieweb.org/en
+---
+
+This post only has a name and the content comes back empty
+
+"
+`;
+
 exports[`should ignore properties from Aaron's post 1`] = `
 "---
 date: 2023-04-28T06:39:26.637Z

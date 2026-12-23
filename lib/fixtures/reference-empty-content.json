@@ -1,0 +1,24 @@
+{
+  "type": "entry",
+  "in-reply-to": "https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/",
+  "content": {
+    "text": "This post only has a name and the content comes back empty"
+  },
+  "category": ["IndieWeb"],
+  "syndication": ["https://news.indieweb.org/en"],
+  "references": {
+    "https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/": {
+      "type": "entry",
+      "name": "What are your Christmas traditions?",
+      "category": ["Question of the week", "Question of the week", "Christmas"],
+      "url": "https://openmentions.com/news/question-of-the-week/what-are-your-christmas-traditions/",
+      "content": {
+        "html": "<div class=\"syndication-links\"></div>"
+      }
+    }
+  },
+  "published": "2026-07-26T02:19:14.158Z",
+  "slug": "you-dont-have-to-blog-like-me",
+  "url": "http://localhost:8080/posts/2026/07/26/you-dont-have-to-blog-like-me",
+  "post-status": "published"
+}
